@@ -6,6 +6,7 @@ URL:		https://mathomatic.org/
 Source0:	http://mathomatic.org/%{name}-%{version}.tar.bz2
 License:	LGPLv2
 Group:		Sciences/Mathematics
+BuildRequires:	make
 BuildRequires:	desktop-file-utils
 BuildRequires:	ncurses-devel
 BuildRequires:	readline-devel
