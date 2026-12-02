@@ -1,8 +1,8 @@
 Name:		mathomatic
 Version:	16.0.5
-Release:	2
+Release:	3
 Summary:	General purpose CAS (Computer Algebra System)
-URL:		https://mathomatic.org/
+URL:		https://launchpad.net/mathomatic
 Source0:	http://mathomatic.org/%{name}-%{version}.tar.bz2
 License:	LGPLv2
 Group:		Sciences/Mathematics
